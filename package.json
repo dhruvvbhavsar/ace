@@ -1,0 +1,69 @@
+{
+  "name": "ace",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@ant-design/icons": "^5.5.2",
+    "@fortawesome/free-solid-svg-icons": "^6.6.0",
+    "@fortawesome/react-fontawesome": "^0.2.2",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "ace": "file:",
+    "antd": "^5.22.5",
+    "assert": "^2.1.0",
+    "axios": "^1.7.7",
+    "bootstrap": "^5.0.1",
+    "buffer": "^6.0.3",
+    "crypto-browserify": "^3.12.1",
+    "dotenv": "^16.4.5",
+    "framer-motion": "^11.11.9",
+    "hamburger-react": "^2.5.1",
+    "less": "^4.2.1",
+    "less-loader": "^12.2.0",
+    "lodash.debounce": "^4.0.8",
+    "razorpay": "^2.9.5",
+    "react": "^18.3.1",
+    "react-app-rewired": "^2.2.1",
+    "react-dom": "^18.3.1",
+    "react-icons": "^5.3.0",
+    "react-player": "^2.16.0",
+    "react-router-dom": "^6.27.0",
+    "react-scripts": "5.0.1",
+    "react-tooltip": "^5.28.0",
+    "sass": "^1.80.3",
+    "stream-browserify": "^3.0.0",
+    "swiper": "^11.1.14",
+    "util": "^0.12.5",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "react-app-rewired start",
+    "build": "react-app-rewired build",
+    "test": "react-app-rewired test"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "browser": {
+    "crypto": "crypto-browserify",
+    "stream": "stream-browserify",
+    "assert": "assert",
+    "util": "util"
+  }
+}
