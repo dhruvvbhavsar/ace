@@ -17,6 +17,11 @@ import newpatient from "../../assets/gif/newpatient.gif";
 import ot from "../../assets/gif/OT_New.gif";
 import thirtParty from "../../assets/gif/Third_party_new.gif";
 
+import gdpr from "../../assets/logo/GDPR.png";
+import abdm from "../../assets/logo/ABDM.png";
+import hippa from "../../assets/logo/HIPPA.png";
+import iso from "../../assets/logo/ISO.png";
+
 import { Link } from "react-router-dom";
 // import video from "../../assets/video/acevideo.mp4";
 import video from "../../assets/video/Ace_video.mp4";
@@ -245,8 +250,24 @@ function Home() {
               Subscribe Now
             </Link>
           )}
+          <div className="logo-container" data-aos="fade-up" data-aos-delay="300">
+            <div className="logo">
+              <img src={gdpr} alt="Certification 1" />
+            </div>
+            <div className="logo">
+              <img src={abdm} alt="Certification 2" />
+            </div>
+            <div className="logo">
+              <img src={hippa} alt="Certification 3" />
+            </div>
+            <div className="logo">
+              <img src={iso} alt="Certification 4" />
+            </div>
+          </div>
         </div>
       </div>
+
+
     </>
   );
 }

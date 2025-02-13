@@ -284,25 +284,53 @@
 }
 
 .before-footer {
-  height: 500px;
+  min-height: 300px;
+  padding: 40px 0;
   background: var(--white);
+  
   .before-footer-cont {
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    padding: 20px;
 
     .sub-title {
       text-align: center;
-      margin-bottom: 0px !important;
-
-      span {
-        font-weight: 300 !important;
-      }
     }
+    
     .title {
       text-align: center;
       line-height: 150%;
+      margin-bottom: 2rem;
+    }
+
+    .logo-container {
+      margin: 2rem auto;
+      gap: 6rem;
+      padding: 0 1rem;
+      
+      @media screen and (max-width: 768px) {
+        gap: 4rem;
+        .logo {
+          scale: 1.8;
+          
+          &:nth-child(2) {
+            scale: 2;
+          }
+        }
+      }
+      
+      @media screen and (max-width: 480px) {
+        gap: 2rem;
+        .logo {
+          scale: 1.5;
+          
+          &:nth-child(2) {
+            scale: 1.7;
+          }
+        }
+      }
     }
   }
 }
@@ -315,6 +343,9 @@
 
     .title {
       font-size: 20px !important;
+      br {
+        display: none;
+      }
     }
   }
 }
