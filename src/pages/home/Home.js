@@ -240,16 +240,19 @@ function Home() {
             <span>ACE today, and see the difference.</span>
           </h4>
 
-          {country === "India" && (
-            <Link to="/pricing/in" className="btn">
-              Subscribe Now
-            </Link>
-          )}
-          {country === "UK" && (
-            <Link to="/pricing/uk" className="btn">
-              Subscribe Now
-            </Link>
-          )}
+          <div className="button-container">
+            {country === "India" && (
+              <Link to="/pricing/in" className="btn">
+                Subscribe Now
+              </Link>
+            )}
+            {country === "UK" && (
+              <Link to="/pricing/uk" className="btn">
+                Subscribe Now
+              </Link>
+            )}
+          </div>
+
           <div className="logo-container" data-aos="fade-up" data-aos-delay="300">
             <div className="logo">
               <img src={gdpr} alt="Certification 1" />

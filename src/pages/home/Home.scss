@@ -305,10 +305,17 @@
       margin-bottom: 2rem;
     }
 
+    .button-container {
+      margin-bottom: 1rem;
+      z-index: 2;
+      position: relative;
+    }
+
     .logo-container {
       margin: 2rem auto;
       gap: 6rem;
       padding: 0 1rem;
+      margin-top: 2rem;
       
       @media screen and (max-width: 768px) {
         gap: 4rem;
