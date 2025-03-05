@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
 import "./Footer.scss";
-import logo from "../../assets/acelogo-w.webp";
+import logo from "../../assets/ACE.png";
 import { IoMailSharp } from "react-icons/io5";
 import { FaPhone } from "react-icons/fa6";
 import { Link } from "react-router-dom";

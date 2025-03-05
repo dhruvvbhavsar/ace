@@ -1,7 +1,7 @@
 import "./Header.scss";
 import Hamburger from "hamburger-react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import logo from "../../assets/acelogo.webp";
+import logo from "../../assets/ACE.png";
 import React, { useEffect, useState, useRef } from "react";
 import { IoIosArrowUp, IoIosArrowDown } from "react-icons/io";
 import { IoCloseOutline } from "react-icons/io5";
